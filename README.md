@@ -3,6 +3,9 @@
 [![Latest Version on Packagist](https://img.shields.io/github/v/release/OccTherapist/rich-editor-link-rel-for-filament?style=flat-square)](https://packagist.org/packages/occ-therapist/rich-editor-link-rel-for-filament)
 [![Tests](https://img.shields.io/github/actions/workflow/status/OccTherapist/rich-editor-link-rel-for-filament/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/OccTherapist/rich-editor-link-rel-for-filament/actions)
 [![License](https://img.shields.io/github/license/OccTherapist/rich-editor-link-rel-for-filament?style=flat-square)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/OccTherapist/rich-editor-link-rel-for-filament?style=flat-square)](https://github.com/OccTherapist/rich-editor-link-rel-for-filament)
+
+<img src="thumbnail.jpg" alt="Rich Editor Link Rel for Filament" class="filament-hidden">
 
 Edit HTML `rel` attributes on links inside Filament’s RichEditor — e.g. `sponsored`, `nofollow`, `external`, `noopener`, `noreferrer`.
 
