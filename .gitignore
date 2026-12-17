@@ -1,0 +1,8 @@
+/vendor
+/composer.lock
+/.phpunit.cache
+/.idea
+/.vscode
+.phpunit.result.cache
+auth.json
+node_modules
